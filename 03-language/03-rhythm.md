@@ -173,7 +173,14 @@ opinion about the delay. Smooth prose would lose both.
 | Exclamation | Low | Low (don't overuse) |
 | Parentheses | Low | Moderate (for asides) |
 
-If your prose uses only commas and periods, it's flat. Add variety.
+## 2026 punctuation caveat
+
+Public 2026 audits report em-dash use has fallen sharply in some frontier
+models (for example, Opus 5.5 was reported at 99% fewer em-dashes than
+Opus 5). Do not treat a low em-dash count alone as a stable AI tell. The
+stable rhythm signals remain uniform sentence length, uniform paragraph
+shape, and missing fragments, questions, or asides; punctuation preference
+varies by model generation.
 
 ## The transition rule
 
