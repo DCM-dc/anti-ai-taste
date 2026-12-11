@@ -2,8 +2,8 @@
 
 ## Default reflex
 
-- Library: **Lucide** (or Heroicons)
-- The same four icons on every feature card: `Zap`, `Shield`, `Rocket`, `Sparkles`
+- Library: **Lucide** (or Heroicons), used as the only icon set on the page
+- The same recurring icons on every feature card: `Zap`, `Shield`, `Rocket`, `Sparkles`, `Brain`
 - Backup four: `Check`, `Star`, `ArrowRight`, `Bell`
 - Style: thin 1.5px stroke, 24×24, monochrome
 - Usage: one icon per feature card, top-left, in a `rounded-2xl` container
@@ -14,11 +14,11 @@
 Lucide is the icon library that ships with shadcn/ui, which is the component
 system most represented in AI-generated frontends. `Zap` is Lucide's
 "speed/fast" icon. `Shield` is "security." `Rocket` is "launch/scale."
-`Sparkles` is "AI/new." These four cover 90% of marketing-feature use cases,
-so the model reaches for them constantly.
+`Sparkles` and `Brain` are the recurring "AI/new" icons. These cover most
+marketing-feature use cases, so the model reaches for them constantly.
 
 The problem is not Lucide itself. The problem is the **reflex**: every
-feature needs an icon, every icon is from the same set, the same four
+feature needs an icon, every icon is from the same set, the same few
 appear across every product. After you've seen `Zap / Shield / Rocket` on
 ten AI pages, the eleventh is recognizable on sight.
 
@@ -65,7 +65,7 @@ ten AI pages, the eleventh is recognizable on sight.
 
 **Why this smells:**
 - The icons are redundant with the labels. `Zap` next to "Fast" adds zero information.
-- The same four icons appear on every other AI page.
+- The same icons appear on every other AI page.
 - The icons are in `rounded-2xl` tinted containers — the centroid icon treatment.
 - Emoji as feature icons is an immediate giveaway.
 
@@ -91,8 +91,8 @@ ten AI pages, the eleventh is recognizable on sight.
      as the data tables.
 
   What we DON'T use:
-  - Lucide Zap/Shield/Rocket/Sparkles — these are marketing icons; this
-    is a tool, not a marketing site.
+  - Lucide Zap/Shield/Rocket/Sparkles/Brain — these are marketing icons;
+    this is a tool, not a marketing site.
   - Emoji — never on a tool UI.
   - Tinted rounded-2xl containers — the icons sit in line with text,
     same as data labels.
@@ -158,7 +158,7 @@ The test: **if you remove the icon, is information lost?** If no, remove.
 
 Lucide is not banned. But:
 
-- **Don't use the marketing 4-pack** (`Zap`, `Shield`, `Rocket`, `Sparkles`) — these are the centroid.
+- **Don't use the marketing pack** (`Zap`, `Shield`, `Rocket`, `Sparkles`, `Brain`) — these are the centroid.
 - **Consider alternative libraries** for differentiation: Phosphor, Iconoir, Tabler, Heroicons.
 - **Custom SVG is often better** for domain-specific concepts. Lucide doesn't have a "battery cell" icon; an IEC symbol does.
 - **Match the stroke weight to the rest of the UI.** If your data tables use 1px borders, your icons should be 1.5px stroke. Don't use Lucide's default 2px stroke in a 1px UI.
@@ -194,7 +194,7 @@ For everything else, including any "serious" product, emoji as icons is forbidde
    If not, delete the icon.
 2. **Which library are you using, and why?**
    "It's the default" is not a reason. "It has the symbols my domain uses" is.
-3. **Are you using `Zap / Shield / Rocket / Sparkles`?**
+3. **Are you using `Zap / Shield / Rocket / Sparkles / Brain`?**
    If yes, you're in centroid territory. Find alternative icons or omit.
 4. **Are you using emoji as feature icons?**
    If yes, this is one of the strongest AI tells. Replace or omit.
@@ -230,7 +230,7 @@ Design the icon system. Before producing, answer:
    [ Lucide | Phosphor | Iconoir | Tabler | custom SVG | none ]
    Why this source? "It's the default" is not a reason.
 
-3. Are you using Zap / Shield / Rocket / Sparkles?
+3. Are you using Zap / Shield / Rocket / Sparkles / Brain?
    yes / no. If yes, replace with non-centroid alternatives or omit.
 
 4. Are you using emoji as feature icons?
