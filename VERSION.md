@@ -28,10 +28,10 @@ examples in this repo are still accurate or have gone stale.
 
 | Field | Value |
 |---|---|
-| Last calibrated | 2025-08 |
-| Calibrated against | GPT-4-class, Claude 3.5-class, and Gemini 1.5-class assistant surfaces (chat + agent modes) |
-| Next review due | 2026-02 (6 months from calibration) |
-| Surface-tell status | Examples reflect 2024–2025 model defaults. Indigo/violet gradient, Inter-everywhere, `rounded-2xl`, "delve/leverage/foster," "not X but Y" sentence shape, hero→3-col→pricing→footer grammar — all still observed in mainstream model output as of calibration date. |
+| Last calibrated | 2026-12-11 (directional public-evidence review; formal 5–10 sample audit not run in this pass) |
+| Calibrated against | Public 2026 observations of GPT-6.2 Astra/Sol, Claude Opus 5.5 / Fable 5.2 / Mythos 5.2 / Haiku 5.5, and Gemini 3.1 Pro (reported in third-party audits; not a vendor benchmark) |
+| Next review due | 2027-06 |
+| Surface-tell status | The 2024–2025 defaults (indigo/violet gradient, Inter-everywhere, `rounded-2xl`, "delve/leverage/foster," "not X but Y," hero→3-col→pricing→footer grammar) still appear in 2026 landing-page and prose audits. Public audits also report recurring newer defaults: Space Grotesk / Instrument Serif / Geist pairings, dark-mode contrast failures, colored glows, Lucide-only icon sets with bolt/sparkles/brain, and model-family corrective-framing phrases. |
 | Structural-tell status | Principles remain valid. The "name a source" rule, the three-tier source classification, the decision-tier framework, and the cross-domain coherence rule are model-agnostic. |
 
 ---
@@ -71,6 +71,7 @@ Record the result in the calibration log below.
 | Date | Calibrator | Model(s) checked | Finding | Action taken |
 |---|---|---|---|---|
 | 2025-08 | repo author | GPT-4-class, Claude 3.5-class, Gemini 1.5-class | Guide's examples match observed defaults | Initial calibration |
+| 2026-12-11 | scheduled maintainer | Public 2026 audits covering GPT-6.2 Astra/Sol, Claude Opus 5.5 / Fable 5.2 / Mythos 5.2 / Haiku 5.5, Gemini 3.1 Pro | Legacy Inter/indigo/three-card/feature-word defaults still observed; newer recurring font, dark-mode contrast, icon-set, and model-family corrective-framing tells identified. Evidence is directional community/research-audit material, not a vendor sample benchmark; formal unconstrained-sample occurrence audit remains pending. | Added 2026 reported surface tells to `02-visual/01-color.md`, `02-visual/02-typography.md`, `02-visual/06-iconography.md`, `03-language/01-vocabulary.md`, `03-language/02-syntax.md`, and qualified the em-dash observation in `03-language/03-rhythm.md`. Structural/epistemology files unchanged. |
 
 (Add a row each time you re-calibrate. Note what changed and which
 files were updated.)
