@@ -74,6 +74,22 @@
 - [ ] Stroke weight matches the rest of the UI's borders / data.
 - [ ] Icon container treatment: not default `rounded-2xl bg-X-50`.
 
+## Alignment & Completeness
+
+Mechanical QA on the rendered output, not the code. A source-driven page still fails here if it is misaligned or clipped.
+
+- [ ] Icons sit on the optical center of their box, not the geometric center. A square icon and a tall thin icon do not share the same midline; nudge the icon so its visual weight reads centered.
+- [ ] Icons in a row share one baseline and one optical height; no icon sits higher or lower than its neighbors.
+- [ ] Icon and label align to the same optical midline, not the text baseline.
+- [ ] Text is centered inside its container on both axes; a centered box with off-center text fails.
+- [ ] Symmetry means equal visual weight, not mirror geometry. Balanced blocks read as balanced; a mirrored layout that leaves one side empty is wrong.
+- [ ] No text is clipped: fixed-height containers, `overflow: hidden`, or tight line-height never cut a glyph in half; buttons never overflow; long text has an explicit truncation or wrap rule.
+- [ ] Icons are not covered by radius, shadow, or adjacent elements; nothing is cropped at small screen sizes.
+- [ ] The page reads as one whole: spacing values come from one scale, and title / body / auxiliary text share consistent size, weight, and color across cards.
+- [ ] Radius, shadow, and border treatments are matched across the page; no block is crowded while another sits empty.
+- [ ] The eye follows one path: headline → core information → action → supporting detail. Emphasis points are limited; decoration does not compete with the main action.
+- [ ] Icon-to-label direction is clear: the icon supports the text it belongs to, not a neighboring element.
+
 ## Final
 
 - [ ] Every major design decision annotated with a source comment.
