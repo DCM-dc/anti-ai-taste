@@ -27,6 +27,17 @@
 > Build the future of work · Supercharge your workflow ·
 > Harness the power of AI · Empower your team
 
+### 2026 reported model-family and dialogue tells
+
+Public 2026 audits report phrases that cluster by model family. These drift
+between releases; treat them as candidates for the density check, not as
+permanent bans or mechanical synonym swaps.
+
+- Reported Claude-family: "this matters", "why X matters", "dependable"
+- Reported OpenAI Astra-family: "another dimension", "may provide", "can provide", "not simply", "rather than relying on"
+- Dialogue/chat preamble and closings: "Great question.", "Here is a breakdown of…", "Based on your question…", "I hope this helps.", "If you want, I can also…"
+- Sincerity modifiers: genuinely, honestly, straightforward
+
 ## Why the reflex exists
 
 These words appear with disproportionate frequency in AI-generated text
