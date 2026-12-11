@@ -5,6 +5,7 @@
 - **Sentence length uniformity**: most sentences 15–25 words, all paragraphs similar shape
 - **"Not X, but Y"** negation-parallel structure, used as a default reflex for any contrast
 - **"Not only X, but also Y"** as the default escalation
+- **Corrective framing variants**: "not simply X", "rather than relying on X", "the _ is not simply _", "is not just X, instead it is Y"; and the evolved cousin "more than an X, it's a Y"
 - **Three-part parallelism** ("We build. We ship. We scale.") as the default rhythmic flourish
 - **"X is the Y of Z"** definitional metaphor as the default philosophical flourish
 - **Passive voice in technical descriptions** ("is optimized," "are designed to")
@@ -82,6 +83,9 @@ writing. It's not banned — sometimes it's the right move. But:
   race condition we can't fix without rewriting the scheduler" is surprising.
 - **Never use it as a default reflex for any contrast.** Most contrasts
   are better expressed with "but," "however," or just two sentences.
+- The corrective-framing variants above share this rule: "not simply X"
+  and "rather than relying on X" are still contrast reflexes unless the
+  contrast carries information.
 
 | Reflex (bad) | Surprising (acceptable) |
 |---|---|
