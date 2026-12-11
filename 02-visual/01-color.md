@@ -2,13 +2,13 @@
 
 ## Default reflex
 
-The model reaches for:
-
 - Primary: `#3b82f6` (Tailwind `blue-500`) or `#6366f1` (`indigo-500`) or `#8b5cf6` (`purple-500`)
 - Gradient: indigo → violet → fuchsia, diagonal 135°
 - Background: `#ffffff` or `#f8fafc` (`slate-50`)
 - Text: `slate-900` on `slate-50`, `slate-600` for secondary
 - Accent: emerald for success, rose for error, amber for warning
+- Permanent dark mode with medium-grey body text and all-caps section labels; body contrast often below WCAG AA
+- Large colored glows and colored box-shadows as the dark-mode substitute for the old light gradient
 
 ## Why the reflex exists
 
@@ -103,6 +103,9 @@ Before committing a palette, answer all of these out loud:
    communicates, it's decoration — delete it.
 6. **Could this palette appear in 1000 other AI outputs?** If yes, it's the
    centroid. Source harder.
+7. **Does body text meet the required contrast?** In dark mode, check the
+   actual text color against the surface; medium-grey body text that fails
+   WCAG AA is a default, not a deliberate dark-mode choice.
 
 ## Anti-pattern: the new default
 
