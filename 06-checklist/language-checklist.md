@@ -11,6 +11,7 @@
 - [ ] English signature words scanned for: delve, leverage, utilize, foster, harness, catalyze, unlock, unleash, elevate, revolutionize, amplify, illuminate, elucidate, supercharge, resonate, navigate, embrace, embark, underscore, meticulous, pivotal, robust, intricate, nuanced, seamless, vibrant, unparalleled, comprehensive, tapestry, landscape, realm, paradigm.
 - [ ] Chinese signature words scanned for: 至关重要, 综上所述, 由此可见, 不难看出, 值得注意的是, 与此同时, 在当下时代, 赋能, 迭代, 多措并举, 根植于, 奠定基础, 标志着……的转变, 时代的转折点, 不断变化的格局, 具有重要意义, 行稳致远, 双向奔赴, 守正创新, 有机统一, 相辅相成.
 - [ ] Marketing 4-pack scanned for: "Build the future of," "Supercharge your," "Harness the power of," "Empower your team."
+- [ ] Chat leftovers removed: "Certainly!", "Got it! Here's…", "I hope this helps!", "Let me know if…", "Feel free to reach out…", knowledge-cutoff disclaimers.
 - [ ] Each adjective gives specific information ("seamless" → no; "0-config, 3-second startup" → yes).
 - [ ] Each abstract verb replaced with concrete action ("leverage" → "fine-tune Llama-3 on commit history").
 - [ ] Proper nouns, numbers, dates: at least 3 per 500 words.
