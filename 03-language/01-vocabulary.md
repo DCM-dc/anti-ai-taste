@@ -35,8 +35,9 @@ permanent bans or mechanical synonym swaps.
 
 - Reported Claude-family: "this matters", "why X matters", "dependable"
 - Reported OpenAI Astra-family: "another dimension", "may provide", "can provide", "not simply", "rather than relying on"
-- Dialogue/chat preamble and closings: "Great question.", "Here is a breakdown of…", "Based on your question…", "I hope this helps.", "If you want, I can also…"
+- Dialogue/chat preamble and closings: "Great question.", "Certainly!", "Got it! Here's…", "Here is a breakdown of…", "Based on your question…", "I hope this helps.", "If you want, I can also…", "Let me know if…", "Feel free to reach out…", "As of my last update…", "Based on available info…"
 - Sincerity modifiers: genuinely, honestly, straightforward
+- Promotional and participial tails: nestled, breathtaking, groundbreaking, boasts, showcases, renowned, stunning; sentence tails such as "Highlighting…", "Underscoring…", "Emphasizing…"
 
 ## Why the reflex exists
 
@@ -204,4 +205,3 @@ Choose vocabulary. Before producing, answer:
 
 Then produce the text. Read it aloud. Mark any word that sounds
 "smart but empty" — those are signature words. Replace them.
-```
