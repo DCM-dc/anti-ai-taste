@@ -8,7 +8,7 @@ The canonical AI landing page grammar:
 [Navbar: logo left, links right, CTA button far right]
 [Hero: centered, H1 + sub + filled CTA + ghost CTA, 100vh, gradient bg]
 [Social proof: 3–5 grayscale logos, "Trusted by"]
-[Features: grid-cols-3, icon + title + 1-line description per card]
+[Features: grid-cols-3, icon + title + 1-line description per card; recurring bento-grid variant with unequal tiles]
 [How it works: 3 steps with numbered circles]
 [Pricing: 3 plans, middle one elevated, rounded-2xl, green checks]
 [Testimonials: 3 cards, 5 stars, headshot + name + title]
@@ -17,7 +17,9 @@ The canonical AI landing page grammar:
 [Footer: 4 columns — Product / Company / Resources / Legal]
 ```
 
-Every section is full-width, vertically stacked, content centered.
+Every section is full-width, vertically stacked, content centered. Spacing
+often falls back to one-off arbitrary values such as `mt-[13px]` instead of
+a shared spacing scale.
 
 ## Why the reflex exists
 
@@ -240,4 +242,3 @@ Design the page layout. Before producing, answer:
    If yes, the tweak is not enough. Rethink the structure.
 
 Then produce the layout. Annotate each structural choice with its source.
-```
