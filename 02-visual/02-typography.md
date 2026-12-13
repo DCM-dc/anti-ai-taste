@@ -6,7 +6,7 @@
 - Heading: **Inter**, just `font-bold` and a larger size
 - Occasionally: **Roboto** or **system-ui**
 - For "techy" feel: **JetBrains Mono** as a body or accent face (overused)
-- Recurring 2026 landing-page pairings reported in public audits: **Space Grotesk**, **Instrument Serif**, and **Geist**; a serif italic accent on one hero word inside an otherwise Inter page
+- Recurring 2026 landing-page pairings reported in public audits: **Space Grotesk**, **Instrument Serif**, **Geist**, **DM Sans**, and **Satoshi**; a serif italic accent on one hero word inside an otherwise Inter page
 - Line-height: 1.5 (Tailwind `leading-normal`)
 - Letter-spacing: default
 - One font, one weight axis, used everywhere
@@ -194,4 +194,3 @@ Choose a typography system. Before producing, answer:
    Justify each non-default value.
 
 Then produce the CSS. Annotate each choice with its source in a comment.
-```
