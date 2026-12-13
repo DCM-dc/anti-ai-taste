@@ -35,6 +35,7 @@
 - [ ] At least one standard section deliberately omitted (hero / social proof / 3-col features / pricing / FAQ / CTA banner / 4-col footer).
 - [ ] No centered hero with H1 + sub + filled CTA + ghost CTA unless explicitly justified.
 - [ ] No `grid-cols-3` feature cards with Lucide Zap/Shield/Rocket unless explicitly justified.
+- [ ] No default bento grid of unequal tiles unless tile weights and content justify it.
 - [ ] No 3-tier pricing with middle elevated and `rounded-2xl` + green checks unless explicitly justified.
 - [ ] No 4-column footer with Product/Company/Resources/Legal unless explicitly justified.
 - [ ] At least one asymmetric grid (`col-span-7 + col-span-5` or similar).
@@ -61,6 +62,7 @@
 - [ ] No `transition: all` anywhere — explicit property lists only.
 - [ ] Hover scale ≤ 1.03 (1.05 is the AI tell).
 - [ ] No bounce / elastic easing unless product is genuinely playful.
+- [ ] No looping pulse or shimmer animation unless it communicates a real state (live, loading, or notification).
 - [ ] `prefers-reduced-motion` respected.
 
 ## Iconography
