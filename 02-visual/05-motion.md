@@ -8,6 +8,7 @@
 - Page transitions: `AnimatePresence` with fade
 - Card hover: lift + scale + shadow growth, all at once
 - Loading: spinner, skeleton, or `motion.div` with `initial={{ opacity: 0 }}`
+- Loop: pulsing or shimmering loop on badges, buttons, or cards; repeated shine/glow animation
 - Bounce easing on everything "playful": `cubic-bezier(0.68, -0.55, 0.265, 1.55)`
 
 One easing, one duration, applied to everything.
@@ -266,4 +267,3 @@ Design the motion system. Before producing, answer:
 
 Then produce the CSS. Define easings as CSS variables. Annotate each
 class with its source. Apply consistently.
-```
