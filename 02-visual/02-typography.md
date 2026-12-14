@@ -7,6 +7,7 @@
 - Occasionally: **Roboto** or **system-ui**
 - For "techy" feel: **JetBrains Mono** as a body or accent face (overused)
 - Recurring 2026 landing-page pairings reported in public audits: **Space Grotesk**, **Instrument Serif**, **Geist**, **DM Sans**, and **Satoshi**; a serif italic accent on one hero word inside an otherwise Inter page
+- UI-smell audit: a **monospace ALL-CAPS "eyebrow" subheading** placed above a page or section title, used as decorative panel furniture rather than a real label role
 - Line-height: 1.5 (Tailwind `leading-normal`)
 - Letter-spacing: default
 - One font, one weight axis, used everywhere
@@ -194,3 +195,4 @@ Choose a typography system. Before producing, answer:
    Justify each non-default value.
 
 Then produce the CSS. Annotate each choice with its source in a comment.
+```
