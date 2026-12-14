@@ -7,6 +7,8 @@
 - Border: `border border-slate-200` on every surface
 - Backdrop: `backdrop-blur-xl bg-white/70` for any floating element
 - Padding: `p-6` (24px) on every card
+- Top accent strip: a colored curved top border or accent bar repeated on every card
+- Card inception: cards nested inside cards without a grouping reason
 
 The whole page uses one radius, one shadow, one border, one padding.
 Mechanically correct, emotionally flat.
@@ -17,6 +19,10 @@ Mechanically correct, emotionally flat.
 library examples. `shadow-md` is the utility marked "cards" in the Tailwind
 docs. The model learned "card = `rounded-2xl shadow-md p-6 border`" as a
 single lexical unit, and reproduces it everywhere.
+
+The top accent strip and nested cards come from the same component-library
+pattern: "modern product card" retrieves as a border-top accent plus an inner
+panel, independent of what the grouped content actually needs.
 
 The result is **no surface hierarchy**. When everything has the same radius,
 the same shadow, and the same border, nothing reads as more important than
@@ -171,6 +177,8 @@ and reads as deliberate.
    / explicit glass aesthetic are reasons.
 6. **What color is the border?**
    Default slate is cold. If your palette is warm, the border should be warm.
+7. **Are cards nested only when an inner group genuinely needs separation?**
+   A card-within-card default is a component-library reflex, not a grouping decision.
 
 ## Anti-pattern: radius as decoration
 
