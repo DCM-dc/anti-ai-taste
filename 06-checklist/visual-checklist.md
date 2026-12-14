@@ -23,6 +23,7 @@
 - [ ] Body face chosen for reading context (not "Inter by default").
 - [ ] Inter alone is refused unless accompanied by a real type system (optical sizing, tracking, weight hierarchy).
 - [ ] Mono restricted to code / data / labels, never body.
+- [ ] No monospace ALL-CAPS eyebrow label above a section heading unless the label role is real.
 - [ ] Optical sizing (`font-variation-settings: 'opsz'`) used if variable font loaded.
 - [ ] Tracking differentiated by role (headlines tight, body default).
 - [ ] Line-height differentiated by role (body loose, headings tight).
@@ -49,6 +50,8 @@
 - [ ] 2–3 shadow recipes, tied to state (rest / hover / float).
 - [ ] Cards in normal flow don't have shadow (border is enough).
 - [ ] Backdrop blur (`backdrop-blur`) used only with explicit reason (macOS-adjacent / overlay-on-photo / explicit glass).
+- [ ] No repeated colored curved top-border accent strip on every card.
+- [ ] Cards are nested only when an inner group needs explicit separation; no card-within-card default.
 - [ ] Border color matches palette temperature.
 
 ## Motion
