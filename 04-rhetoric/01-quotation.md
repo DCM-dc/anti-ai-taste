@@ -9,6 +9,7 @@
 - Quote studies without citing them: "studies show that..."
 - Quote statistics without sourcing them: "80% of users report..."
 - Invent quotes, studies, or statistics when none comes to mind (the worst tell)
+- Claim implementation details in UI copy without basis: e.g., "all files are processed locally in your browser" attached to any file-upload control, even when the product uploads to a server
 
 ## Why the reflex exists
 
@@ -98,6 +99,7 @@ Every quoted statistic, study, or claim must have a **named source**:
 | "many experts believe..." | (delete — if you can't name them, don't cite them) |
 | "80% of users report..." | "in our survey of 47 paying users, 38 reported..." |
 | "in recent years..." | "between 2020 and 2024..." |
+| "processed locally in your browser" (unsupported privacy claim) | The actual transport and processing location, verified against the implementation; otherwise remove the claim |
 
 If you cannot name the source, **do not write the claim**. Vague
 sources are the AI tell; hallucinated sources are worse.
@@ -132,7 +134,7 @@ this topic? If yes, don't use it.
 ## The "quote then analyze" rule
 
 A quote without analysis is ornament. After every quote, the writer must
-**do something with it**: extend it, qualify it, argue with it, apply it.
+**do something with it**: extend it, qualify it, argue with it, or apply it.
 
 ```
 Bad (no analysis):  "As Einstein said, imagination is more important
