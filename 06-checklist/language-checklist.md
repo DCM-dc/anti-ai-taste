@@ -55,6 +55,7 @@
 - [ ] No "research indicates" without naming the research.
 - [ ] No "many users report" without naming the survey.
 - [ ] No "in recent years" without specifying years.
+- [ ] No UI copy claims local processing, privacy, or a feature unless the implementation actually supports it.
 
 ## Final
 
