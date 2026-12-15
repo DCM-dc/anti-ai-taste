@@ -8,6 +8,7 @@
 - Backdrop: `backdrop-blur-xl bg-white/70` for any floating element
 - Padding: `p-6` (24px) on every card
 - Top accent strip: a colored curved top border or accent bar repeated on every card
+- Side accent bar: a thick colored bar down the left or right edge of every card, repeated independently of content grouping
 - Card inception: cards nested inside cards without a grouping reason
 
 The whole page uses one radius, one shadow, one border, one padding.
@@ -22,7 +23,8 @@ single lexical unit, and reproduces it everywhere.
 
 The top accent strip and nested cards come from the same component-library
 pattern: "modern product card" retrieves as a border-top accent plus an inner
-panel, independent of what the grouped content actually needs.
+panel, independent of what the grouped content actually needs. The side
+accent bar is the same reflex on the card's left or right edge.
 
 The result is **no surface hierarchy**. When everything has the same radius,
 the same shadow, and the same border, nothing reads as more important than
@@ -173,12 +175,13 @@ and reads as deliberate.
 4. **Are cards in normal flow shadowed?**
    They probably shouldn't be. Save shadow for state.
 5. **Is `backdrop-blur` used? Why?**
-   "Because it looks nice" is not a reason. macOS-adjacent / overlay-on-photo
-   / explicit glass aesthetic are reasons.
+   "Because it looks nice" is not a reason. macOS-adjacent / overlay-on-photo / explicit glass aesthetic are reasons.
 6. **What color is the border?**
    Default slate is cold. If your palette is warm, the border should be warm.
 7. **Are cards nested only when an inner group genuinely needs separation?**
    A card-within-card default is a component-library reflex, not a grouping decision.
+8. **Is a colored bar running down a card's left or right edge?**
+   If every card repeats the same side bar, it's decoration, not a grouping decision.
 
 ## Anti-pattern: radius as decoration
 
