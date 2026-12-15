@@ -9,6 +9,7 @@
 - Quote studies without citing them: "studies show that..."
 - Quote statistics without sourcing them: "80% of users report..."
 - Invent quotes, studies, or statistics when none comes to mind (the worst tell)
+- Fabricated social-proof counts: "Trusted by 10,000+ happy customers" or a numbered customer/logo claim with no survey, install count, or named source
 - Claim implementation details in UI copy without basis: e.g., "all files are processed locally in your browser" attached to any file-upload control, even when the product uploads to a server
 
 ## Why the reflex exists
@@ -59,9 +60,9 @@ the single most damaging form of the quotation reflex.
 >
 > The closest thing to a published reference is Google's Eng Productivity
 > Research group, which reported (Winters et al., 2022) that PR review
-> latency correlates with developer satisfaction at r ≈ -0.4 across
-> their sample of 5,000 engineers. Our numbers are smaller and our
-> methodology is weaker, but the direction matches.
+> latency correlates with developer satisfaction at r ≈ -0.4 across their
+> sample of 5,000 engineers. Our numbers are smaller and our methodology
+> is weaker, but the direction matches.
 >
 > I'm not going to claim this generalizes. Twelve engineers, one team,
 > one quarter. Take it as a data point, not a recommendation.
@@ -98,6 +99,7 @@ Every quoted statistic, study, or claim must have a **named source**:
 | "research indicates..." | "Google's Eng Productivity Research group, internal study of 5,000 engineers" |
 | "many experts believe..." | (delete — if you can't name them, don't cite them) |
 | "80% of users report..." | "in our survey of 47 paying users, 38 reported..." |
+| "Trusted by 10,000+ happy customers" (unsourced count) | the actual install or customer number from analytics, billing, or support records; otherwise remove the count |
 | "in recent years..." | "between 2020 and 2024..." |
 | "processed locally in your browser" (unsupported privacy claim) | The actual transport and processing location, verified against the implementation; otherwise remove the claim |
 
@@ -123,10 +125,8 @@ The modal famous-quotes set is: Einstein, Jobs, Gandhi, Mandela, Oprah,
 Churchill, Twain, Edison. These appear in AI text with absurd frequency.
 
 - **Avoid all of them by default.**
-- **If you must quote a famous person, pick one less obvious** (a
-  specialist in the field, a writer on the topic, a practitioner).
-- **Never quote Einstein, Jobs, or Gandhi in a marketing piece.**
-  The combination is instantly recognizable.
+- **If you must quote a famous person, pick one less obvious** (a specialist in the field, a writer on the topic, a practitioner).
+- **Never quote Einstein, Jobs, or Gandhi in a marketing piece.** The combination is instantly recognizable.
 
 The test: would this quote appear in 1000 other AI-generated articles on
 this topic? If yes, don't use it.
