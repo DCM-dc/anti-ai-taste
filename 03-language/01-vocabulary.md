@@ -38,6 +38,7 @@ permanent bans or mechanical synonym swaps.
 - Dialogue/chat preamble and closings: "Great question.", "Certainly!", "Got it! Here's…", "Here is a breakdown of…", "Based on your question…", "I hope this helps.", "If you want, I can also…", "Let me know if…", "Feel free to reach out…", "As of my last update…", "Based on available info…"
 - Sincerity modifiers: genuinely, honestly, straightforward
 - Promotional and participial tails: nestled, breathtaking, groundbreaking, boasts, showcases, renowned, stunning; sentence tails such as "Highlighting…", "Underscoring…", "Emphasizing…"
+- Structure announcements, emphasis crutches, and one-line closers: "Let me walk you through…", "let's break this down", "without further ado", "the real question is", "Full stop.", "Make no mistake", "Should I continue?", "Read that again.", "Let that sink in."; importance puffery: "indelible mark"
 
 ## Why the reflex exists
 
@@ -205,3 +206,4 @@ Choose vocabulary. Before producing, answer:
 
 Then produce the text. Read it aloud. Mark any word that sounds
 "smart but empty" — those are signature words. Replace them.
+```
