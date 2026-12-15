@@ -51,6 +51,7 @@
 - [ ] Cards in normal flow don't have shadow (border is enough).
 - [ ] Backdrop blur (`backdrop-blur`) used only with explicit reason (macOS-adjacent / overlay-on-photo / explicit glass).
 - [ ] No repeated colored curved top-border accent strip on every card.
+- [ ] No repeated colored side bar on the left or right edge of every card.
 - [ ] Cards are nested only when an inner group needs explicit separation; no card-within-card default.
 - [ ] Border color matches palette temperature.
 
