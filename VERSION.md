@@ -28,10 +28,10 @@ examples in this repo are still accurate or have gone stale.
 
 | Field | Value |
 |---|---|
-| Last calibrated | 2026-12-15 (directional public-evidence review; formal 5–10 sample audit not run in this pass) |
-| Calibrated against | Public 2026 observations of GPT-6.3 Astra, GPT-6.2 Astra/Sol, Claude Opus 5.5 / Fable 5.2 / Mythos 5.2 / Haiku 5.5, Gemini 4 Audio/Live, and Gemini 3.1 Pro; Dec 14–15 2026 community/audit material: designlang slop scanner, deslop scanner rules, promptplay model-word list, and the Sitepeel 2026 report; OpenAI, Anthropic, and Google release pages checked with no new foundation-model release in this window (reported items were agent-product launches) |
+| Last calibrated | 2026-12-16 (directional public-evidence review; formal 5–10 sample audit not run in this pass) |
+| Calibrated against | Public Dec 15–16 2026 audits: Mowgli Dec 4 UI-tell list, Terry Djony Oct 27 landing-page guide, dev.to Dec 7 LLM UI-smell note, designlang slop scanner, deslop 48-rule scanner, promptplay model-word list, Kompozy 2026 tells index; OpenAI, Anthropic, and Google release pages checked. Gemini Decision 2 is a scoring/probability model and Lyria 4 is a music model; neither produces generic landing-page or prose defaults, and no new general-purpose foundation model shipped in this window. |
 | Next review due | 2027-06 |
-| Surface-tell status | The 2024–2025 defaults (indigo/violet gradient, Inter-everywhere, `rounded-2xl`, "delve/leverage/foster," "not X but Y," hero→3-col→pricing→footer grammar) still appear in 2026 landing-page and prose audits. Public audits also report recurring newer defaults: Space Grotesk / Instrument Serif / Geist / DM Sans / Satoshi pairings, dark-mode contrast failures, colored glows, Lucide-only icon sets with bolt/sparkles/brain, bento-tile layout variants, pulse/shimmer loops, model-family corrective-framing phrases, residual chatbot opener/closer phrases, monospace ALL-CAPS eyebrow labels, repeated colored top-border accent strips and nested cards, unsupported local-processing boilerplate in UI copy, repeated card side accent bars, structure-announcement / emphasis-crutch / one-line-closer phrases, and unsourced social-proof customer counts. |
+| Surface-tell status | The 2024–2025 defaults (indigo/violet gradient, Inter-everywhere, `rounded-2xl`, "delve/leverage/foster," "not X but Y," hero→3-col→pricing→footer grammar) still appear in 2026 landing-page and prose audits. Public audits also report recurring newer defaults: Space Grotesk / Instrument Serif / Geist / DM Sans / Satoshi pairings, dark-mode contrast failures, colored glows, Lucide-only icon sets with bolt/sparkles/brain, bento-tile layout variants, pulse/shimmer loops, model-family corrective-framing phrases, residual chatbot opener/closer phrases, monospace ALL-CAPS eyebrow labels, repeated colored top-border accent strips and nested cards, unsupported local-processing boilerplate in UI copy, repeated card side accent bars, structure-announcement / emphasis-crutch / one-line-closer phrases, unsourced social-proof customer counts, and an oversized hero big-number stats strip without a measured source. |
 | Structural-tell status | Principles remain valid. The "name a source" rule, the three-tier source classification, the decision-tier framework, and the cross-domain coherence rule are model-agnostic. |
 
 ---
@@ -75,6 +75,7 @@ Record the result in the calibration log below.
 | 2026-12-13 | scheduled maintainer | Public Oct–Nov 2026 audits; OpenAI GPT-6.3 Astra release note, Anthropic newsroom, Google DeepMind Gemini 4 Audio/Live model cards | Legacy defaults still observed; missing late-2026 directional tells identified: DM Sans/Satoshi font defaults, bento-grid variant, arbitrary spacing values, pulse/shimmer loops, and chatbot opener/closer leftovers. No vendor unconstrained-sample occurrence audit; evidence remains directional. | Added reported tells to `02-visual/02-typography.md`, `02-visual/03-layout.md`, `02-visual/05-motion.md`, `03-language/01-vocabulary.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
 | 2026-12-14 | scheduled maintainer | Public Dec 7–13 2026 UI-smell and design/writing audits; OpenAI, Anthropic, and Google release pages checked; no new major model release in this window | Legacy defaults still observed; previously uncovered UI-smell tells identified: monospace ALL-CAPS eyebrows, top accent-strip / nested cards, and unsupported local-processing UI copy. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added reported tells to `02-visual/02-typography.md`, `02-visual/04-surface.md`, `04-rhetoric/01-quotation.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
 | 2026-12-15 | scheduled maintainer | Public Dec 14–15 2026 design/writing audits: designlang slop scanner, deslop scanner rules, promptplay model-word list, Sitepeel 2026 report; OpenAI, Anthropic, Google release pages checked; no new foundation-model release in this window | Legacy defaults still observed; previously uncovered directional tells: repeated card side accent bar, structure-announcement / emphasis-crutch / one-line-closer phrases, and unsourced social-proof customer counts. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added reported tells to `02-visual/04-surface.md`, `03-language/01-vocabulary.md`, `04-rhetoric/01-quotation.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
+| 2026-12-16 | scheduled maintainer | Public Dec 15–16 2026 audits: Mowgli Dec 4 UI-tell list, Terry Djony Oct 27 landing-page guide, dev.to Dec 7 UI-smell note, designlang, deslop, promptplay, Kompozy; OpenAI, Anthropic, Google release pages checked. Gemini Decision 2 (scoring model) and Lyria 4 (music) do not change generative landing-page/prose defaults; no new general-purpose foundation model in this window. | Legacy defaults still observed; one previously uncovered layout tell recorded: oversized hero big-number stats strip repeated without a measured source. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added the stats-strip tell to `02-visual/03-layout.md` and a source-tracing QA item to `06-checklist/visual-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
 
 (Add a row each time you re-calibrate. Note what changed and which
 files were updated.)
@@ -135,8 +136,8 @@ the calibration date and will drift.
 
 ## For readers using this guide with future models
 
-If you're reading this guide in 2026 or later and the
-`Next review due` date has passed without an update, treat the
+If you're reading this guide in 2026 or later and the `Next review due`
+date has passed without an update, treat the
 **examples** with suspicion but trust the **principles**.
 
 Concretely:
@@ -154,5 +155,5 @@ Concretely:
   Re-derive the list by asking: *what choices does this model now
   make when told to "avoid AI taste"?*
 
-The framework's value is in its structure, not in its examples.
-The examples are a snapshot; the structure is the camera.
+The framework's value is in its structure, not in its examples. The
+examples are a snapshot; the structure is the camera.
