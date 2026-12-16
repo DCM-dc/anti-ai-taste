@@ -34,6 +34,7 @@
 - [ ] Content blocks inventoried with weights before grid chosen.
 - [ ] Equal-weight blocks may share grid; unequal-weight blocks must not.
 - [ ] At least one standard section deliberately omitted (hero / social proof / 3-col features / pricing / FAQ / CTA banner / 4-col footer).
+- [ ] No default big-number stats strip under the hero unless every number traces to a measured source (survey, install count, benchmark, or named metric).
 - [ ] No centered hero with H1 + sub + filled CTA + ghost CTA unless explicitly justified.
 - [ ] No `grid-cols-3` feature cards with Lucide Zap/Shield/Rocket unless explicitly justified.
 - [ ] No default bento grid of unequal tiles unless tile weights and content justify it.
