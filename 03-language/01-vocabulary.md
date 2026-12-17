@@ -9,7 +9,7 @@
 > resonate, navigate, embrace, embark, underscore, meticulous, pivotal,
 > robust, intricate, nuanced, seamless, vibrant, unparalleled, comprehensive,
 > tapestry, landscape, realm, paradigm, game-changer, furthermore, moreover,
-> additionally, consequently, subsequently, nevertheless, nonetheless,
+> additionally, consequently, thereby, subsequently, nevertheless, nonetheless,
 > notably, importantly, in conclusion, to sum up, at the end of the day,
 > in today's fast-paced world, in the realm of, navigate the complexities of,
 > harness the power of, build the future of, supercharge your, empower your team
@@ -39,6 +39,7 @@ permanent bans or mechanical synonym swaps.
 - Sincerity modifiers: genuinely, honestly, straightforward
 - Promotional and participial tails: nestled, breathtaking, groundbreaking, boasts, showcases, renowned, stunning; sentence tails such as "Highlighting…", "Underscoring…", "Emphasizing…"
 - Structure announcements, emphasis crutches, and one-line closers: "Let me walk you through…", "let's break this down", "without further ado", "the real question is", "Full stop.", "Make no mistake", "Should I continue?", "Read that again.", "Let that sink in."; importance puffery: "indelible mark"
+- Transition and framing fillers: "That being said,", "At its core,", "To put it simply,", "A key takeaway is…" — pivots or summaries that add no fact of their own; count toward the density check rather than being banned on sight.
 
 ## Why the reflex exists
 
