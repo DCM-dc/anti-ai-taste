@@ -9,6 +9,7 @@
 - Accent: emerald for success, rose for error, amber for warning
 - Permanent dark mode with medium-grey body text and all-caps section labels; body contrast often below WCAG AA
 - Large colored glows and colored box-shadows as the dark-mode substitute for the old light gradient
+- Gradient text: a headline word or phrase filled with an indigo/violet gradient via `bg-clip-text` (transparent text over the gradient), the typographic cousin of the background gradient
 
 ## Why the reflex exists
 
