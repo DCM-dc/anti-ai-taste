@@ -13,6 +13,7 @@
 - [ ] Accent color has a reason (domain convention / brand secondary / contrast).
 - [ ] Gradient: if used, what does it communicate? If you can't answer, delete it.
 - [ ] No indigo → violet → fuchsia diagonal gradient unless explicitly sourced.
+- [ ] No gradient-clipped headline text (`bg-clip-text` filling a headline word with an indigo/violet gradient) unless the gradient traces to a real source.
 - [ ] Border color matches palette temperature (slate is cold; warm palette needs warm border).
 - [ ] Could this palette appear in 1000 other AI outputs? If yes, source harder.
 
