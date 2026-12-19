@@ -13,6 +13,7 @@
 - [ ] Marketing 4-pack scanned for: "Build the future of," "Supercharge your," "Harness the power of," "Empower your team."
 - [ ] Chat leftovers removed: "Certainly!", "Got it! Here's…", "I hope this helps!", "Let me know if…", "Feel free to reach out…", "Let me walk you through…", "let's break this down", "without further ado", "the real question is", "Full stop.", "Make no mistake", "Should I continue?", "Let that sink in.", knowledge-cutoff disclaimers.
 - [ ] Transition/framing phrases scanned for: "That being said,", "At its core,", "To put it simply,", "A key takeaway is…" — count as density fillers, not banned on sight.
+- [ ] Model-family stock phrases checked: Argon-family "half the battle", "bridges the gap", "crystal clear", "heavy lifting", "gold standard", "fantastic", "incredible", "drastically", "unmatched", "conversely"; treat as density candidates, not mechanical bans.
 - [ ] Each adjective gives specific information ("seamless" → no; "0-config, 3-second startup" → yes).
 - [ ] Each abstract verb replaced with concrete action ("leverage" → "fine-tune Llama-3 on commit history").
 - [ ] Proper nouns, numbers, dates: at least 3 per 500 words.
@@ -61,5 +62,5 @@
 ## Final
 
 - [ ] Read aloud. Mark any sentence that sounds "smart but empty." Replace with content.
-- [ ] Could this paragraph appear in 1000 other documents? If yes, add specificity.
+- [ ] Could this paragraph appear in 1000 other documents? If yes, redo.
 - [ ] Does the text admit uncertainty anywhere? If never, it's overconfident. Add one honest hedge with a reason.
