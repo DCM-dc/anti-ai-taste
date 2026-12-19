@@ -9,7 +9,7 @@ The canonical AI landing page grammar:
 [Hero: centered, H1 + sub + filled CTA + ghost CTA, 100vh, gradient bg]
 [Social proof: 3–5 grayscale logos, "Trusted by"]
 [Stats: a row of three–four oversized KPI numbers under the hero, repeated without a measured source]
-[Features: grid-cols-3, icon + title + 1-line description per card; recurring bento-grid variant with unequal tiles]
+[Features: grid-cols-3, icon + title + 1-line description per card; recurring bento-grid variant with unequal tiles; icons or abstract shapes used where a real screenshot, interface, or product photo should demonstrate the product]
 [How it works: 3 steps with numbered circles]
 [Pricing: 3 plans, middle one elevated, rounded-2xl, green checks]
 [Testimonials: 3 cards, 5 stars, headshot + name + title]
@@ -19,6 +19,8 @@ The canonical AI landing page grammar:
 ```
 
 The hero stats strip is the same reflex as the social-proof logo row: three or four oversized KPI figures sit between the hero and the feature grid even when no survey, install count, benchmark, or named measured metric backs the number. A number without a source is decoration, not proof.
+
+The missing-product-asset reflex: cards lean on icons, blurred blobs, or abstract illustrations instead of a screenshot, interface, or physical product photo when the product itself is what the page should demonstrate. An icon summarizes a feature; it does not show the product.
 
 Every section is full-width, vertically stacked, content centered. Spacing
 often falls back to one-off arbitrary values such as `mt-[13px]` instead of
@@ -132,12 +134,10 @@ The grammar is internally consistent and not always wrong — but it's
     <section class="col-span-12 lg:col-span-7">
       <BatteryReadout :install-id="current" />
     </section>
-
     <!-- Install list: 5 cols, secondary -->
     <aside class="col-span-12 lg:col-span-5">
       <InstallList />
     </aside>
-
     <!-- Alert log: 12 cols, chronological, not "cards" -->
     <section class="col-span-12">
       <AlertLog />
