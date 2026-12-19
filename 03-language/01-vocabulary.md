@@ -35,6 +35,7 @@ permanent bans or mechanical synonym swaps.
 
 - Reported Claude-family: "this matters", "why X matters", "dependable"
 - Reported OpenAI Astra-family: "another dimension", "may provide", "can provide", "not simply", "rather than relying on"
+- Reported Gemini Argon-family: "half the battle", "bridges the gap", "crystal clear", "heavy lifting", "gold standard"; emphatic adjectives "fantastic", "incredible", "drastically", "unmatched"; formal transition "conversely"
 - Dialogue/chat preamble and closings: "Great question.", "Certainly!", "Got it! Here's…", "Here is a breakdown of…", "Based on your question…", "I hope this helps.", "If you want, I can also…", "Let me know if…", "Feel free to reach out…", "As of my last update…", "Based on available info…"
 - Sincerity modifiers: genuinely, honestly, straightforward
 - Promotional and participial tails: nestled, breathtaking, groundbreaking, boasts, showcases, renowned, stunning; sentence tails such as "Highlighting…", "Underscoring…", "Emphasizing…"
@@ -65,8 +66,8 @@ nearby. Density is the tell, not presence.
 > and **unlock new possibilities**. The **intricate tapestry** of modern
 > work demands **robust** solutions that **navigate the complexities** of
 > **an ever-changing landscape**. **Furthermore**, **delving** into these
-> **paradigm-shifting** technologies **empowers** teams to **elevate**
-> their productivity to **unparalleled** heights. **At the end of the day**,
+> **paradigm-shifting** technologies **empowers** teams to **elevate** their
+> productivity to **unparalleled** heights. **At the end of the day**,
 > the **pivotal** question is not whether to adopt AI, but how to **embark**
 > on this **transformative journey**.
 
