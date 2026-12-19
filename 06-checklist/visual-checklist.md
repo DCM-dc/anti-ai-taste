@@ -39,6 +39,7 @@
 - [ ] No centered hero with H1 + sub + filled CTA + ghost CTA unless explicitly justified.
 - [ ] No `grid-cols-3` feature cards with Lucide Zap/Shield/Rocket unless explicitly justified.
 - [ ] No default bento grid of unequal tiles unless tile weights and content justify it.
+- [ ] Real product asset (screenshot, interface, or product photo) appears where the product itself should be demonstrated; icons and abstract shapes do not substitute for it.
 - [ ] No 3-tier pricing with middle elevated and `rounded-2xl` + green checks unless explicitly justified.
 - [ ] No 4-column footer with Product/Company/Resources/Legal unless explicitly justified.
 - [ ] At least one asymmetric grid (`col-span-7 + col-span-5` or similar).
