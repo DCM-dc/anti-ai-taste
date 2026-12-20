@@ -41,6 +41,7 @@ permanent bans or mechanical synonym swaps.
 - Promotional and participial tails: nestled, breathtaking, groundbreaking, boasts, showcases, renowned, stunning; sentence tails such as "Highlighting…", "Underscoring…", "Emphasizing…"
 - Structure announcements, emphasis crutches, and one-line closers: "Let me walk you through…", "let's break this down", "without further ado", "the real question is", "Full stop.", "Make no mistake", "Should I continue?", "Read that again.", "Let that sink in."; importance puffery: "indelible mark"
 - Transition and framing fillers: "That being said,", "At its core,", "To put it simply,", "A key takeaway is…" — pivots or summaries that add no fact of their own; count toward the density check rather than being banned on sight.
+- Mid-2026 watchlist words: quietly, steady, practical, prioritize — reported in community word lists as the newer safer replacements for the 2023–2024 signature words; count as density candidates, not standalone bans.
 
 ## Why the reflex exists
 
@@ -177,7 +178,7 @@ signature words. The cure is not a different safe word — it's a specific one.
 
 ```
 Bad:    "Don't use 'leverage,' use 'utilize' instead."    ← still AI
-Worse:  "Don't use 'leverage,' use 'synergize' instead."  ← more AI
+Worse:  "Don't use 'leverage,' use 'synergize' instead."    ← more AI
 Good:   "Don't write 'leverage.' Write what you actually do:
         'we fine-tune Llama-3 on our commit history.'"    ← specific
 ```
