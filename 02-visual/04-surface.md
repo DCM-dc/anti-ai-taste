@@ -10,6 +10,7 @@
 - Top accent strip: a colored curved top border or accent bar repeated on every card
 - Side accent bar: a thick colored bar down the left or right edge of every card, repeated independently of content grouping
 - Card inception: cards nested inside cards without a grouping reason
+- Rotated sticker badge: an absolutely positioned pill rotated a few degrees, in a saturated color unused elsewhere, with an exclamation mark or emoji and an unsupported claim; it floats over the hero or card instead of living in the layout
 
 The whole page uses one radius, one shadow, one border, one padding.
 Mechanically correct, emotionally flat.
@@ -25,6 +26,11 @@ The top accent strip and nested cards come from the same component-library
 pattern: "modern product card" retrieves as a border-top accent plus an inner
 panel, independent of what the grouped content actually needs. The side
 accent bar is the same reflex on the card's left or right edge.
+
+The rotated sticker badge is the same badge reflex detached from the header
+row: the component library treats a pill badge as decorative energy, so the
+agent positions it absolutely, tilts it, and adds a loud claim without
+checking whether the claim has a source.
 
 The result is **no surface hierarchy**. When everything has the same radius,
 the same shadow, and the same border, nothing reads as more important than
@@ -182,6 +188,8 @@ and reads as deliberate.
    A card-within-card default is a component-library reflex, not a grouping decision.
 8. **Is a colored bar running down a card's left or right edge?**
    If every card repeats the same side bar, it's decoration, not a grouping decision.
+9. **Is there a rotated badge, sticker, or floating pill over the layout?**
+   If yes, move the claim into the layout beside the relevant button or feature; remove the tilt, standalone color, and emoji.
 
 ## Anti-pattern: radius as decoration
 

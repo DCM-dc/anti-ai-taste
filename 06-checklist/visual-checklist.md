@@ -56,6 +56,7 @@
 - [ ] No repeated colored curved top-border accent strip on every card.
 - [ ] No repeated colored side bar on the left or right edge of every card.
 - [ ] Cards are nested only when an inner group needs explicit separation; no card-within-card default.
+- [ ] No rotated floating sticker, badge, or pill over the hero or a card; any free-plan, release, or number claim sits in the layout next to the thing it describes.
 - [ ] Border color matches palette temperature.
 
 ## Motion
@@ -77,7 +78,7 @@
 - [ ] For each icon: what information does it add that the label doesn't?
 - [ ] If "nothing," icon is deleted.
 - [ ] No Lucide `Zap / Shield / Rocket / Sparkles` 4-pack.
-- [ ] No emoji as feature icons.
+- [ ] No emoji as feature icons or inside action buttons.
 - [ ] Icon library / source chosen with reason (not "it's the default").
 - [ ] Custom SVG considered for domain-specific concepts.
 - [ ] Stroke weight matches the rest of the UI's borders / data.
