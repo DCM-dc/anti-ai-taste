@@ -57,6 +57,7 @@
 - [ ] No repeated colored side bar on the left or right edge of every card.
 - [ ] Cards are nested only when an inner group needs explicit separation; no card-within-card default.
 - [ ] No rotated floating sticker, badge, or pill over the hero or a card; any free-plan, release, or number claim sits in the layout next to the thing it describes.
+- [ ] No repeated status dots or `NEW` / `BETA` / `AI` pills per card; a badge appears only for a real status or paid feature, and its color carries one meaning across the product.
 - [ ] Border color matches palette temperature.
 
 ## Motion
