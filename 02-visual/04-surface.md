@@ -11,6 +11,7 @@
 - Side accent bar: a thick colored bar down the left or right edge of every card, repeated independently of content grouping
 - Card inception: cards nested inside cards without a grouping reason
 - Rotated sticker badge: an absolutely positioned pill rotated a few degrees, in a saturated color unused elsewhere, with an exclamation mark or emoji and an unsupported claim; it floats over the hero or card instead of living in the layout
+- Status markers without meaning: a green `LIVE` / online dot, a colored dot beside a section name or small label, or a repeated `NEW` / `BETA` / `AI` pill above a card title; each marker gets its own color, but the colors have no shared legend and the status does not change what the user does
 
 The whole page uses one radius, one shadow, one border, one padding.
 Mechanically correct, emotionally flat.
@@ -31,6 +32,11 @@ The rotated sticker badge is the same badge reflex detached from the header
 row: the component library treats a pill badge as decorative energy, so the
 agent positions it absolutely, tilts it, and adds a loud claim without
 checking whether the claim has a source.
+
+The status-dot reflex comes from the same component-library marker pattern:
+badges and dots are treated as decoration that adds energy, so the agent
+repeats a pill or colored dot per section without checking whether the status
+is real, current, or explained.
 
 The result is **no surface hierarchy**. When everything has the same radius,
 the same shadow, and the same border, nothing reads as more important than
@@ -190,6 +196,8 @@ and reads as deliberate.
    If every card repeats the same side bar, it's decoration, not a grouping decision.
 9. **Is there a rotated badge, sticker, or floating pill over the layout?**
    If yes, move the claim into the layout beside the relevant button or feature; remove the tilt, standalone color, and emoji.
+10. **Do repeated dots or pills mark a real status?**
+    A badge earns its place only when it changes what the user does (paid feature, live state, release); its color must carry one meaning across the product. Otherwise remove the marker and put the fact in the label or first sentence.
 
 ## Anti-pattern: radius as decoration
 
