@@ -42,6 +42,7 @@ permanent bans or mechanical synonym swaps.
 - Structure announcements, emphasis crutches, and one-line closers: "Let me walk you through…", "let's break this down", "without further ado", "the real question is", "Full stop.", "Make no mistake", "Should I continue?", "Read that again.", "Let that sink in."; importance puffery: "indelible mark"
 - Transition and framing fillers: "That being said,", "At its core,", "To put it simply,", "A key takeaway is…" — pivots or summaries that add no fact of their own; count toward the density check rather than being banned on sight.
 - Mid-2026 watchlist words: quietly, steady, practical, prioritize — reported in community word lists as the newer safer replacements for the 2023–2024 signature words; count as density candidates, not standalone bans.
+- Measured 2026 corpus-study markers: importance boosters key, essential; emphasis especially; summary formula "in short"; formal substitutes employed, constitutes, and the preposition within. These come from matched-pair and rewrite-vocabulary corpus studies that report document-share differences; keep them as density candidates, not mechanical bans. Consequently and thereby were already recorded above.
 
 ## Why the reflex exists
 
@@ -52,8 +53,8 @@ RLHF training reinforced them because human raters preferred "polished"
 prose, and these words polish.
 
 Max Planck Institute research found "delve" usage surged 654% in academic
-papers after November 2022 — 46% of all historical "delve" uses appeared
-in 15 months. Geostar's analysis of 186,000 articles found some signature
+papers after November 2022 — 46% of all historical "delve" uses appeared in
+15 months. Geostar's analysis of 186,000 articles found some signature
 words appear **2× to 182× more frequently** in AI text than human text.
 
 The signature words **cluster**: when one appears, others usually appear
@@ -178,9 +179,9 @@ signature words. The cure is not a different safe word — it's a specific one.
 
 ```
 Bad:    "Don't use 'leverage,' use 'utilize' instead."    ← still AI
-Worse:  "Don't use 'leverage,' use 'synergize' instead."    ← more AI
+Worse:  "Don't use 'leverage,' use 'synergize' instead."   ← more AI
 Good:   "Don't write 'leverage.' Write what you actually do:
-        'we fine-tune Llama-3 on our commit history.'"    ← specific
+        'we fine-tune Llama-3 on our commit history.'"     ← specific
 ```
 
 ## Instruction template
