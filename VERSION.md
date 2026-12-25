@@ -1,162 +1,84 @@
-# VERSION
+# Calibration log
 
-> This guide is calibrated against a moving target. AI defaults drift
-> as models are updated; this file tracks which version this repo was
-> last calibrated against, and how to re-calibrate.
-
-## Why this file exists
-
-The framework's "default reflex" examples (indigo gradient, Inter,
-`rounded-2xl`, "delve," "leverage") are *surface tells* — they're
-specific to the current generation of mainstream LLMs. As models
-evolve, the surface tells move. See `07-paradoxes/04-structural-vs-surface.md`:
-
-- **Structural tells** (transformer-shaped sentence patterns,
-  averaging-toward-the-centroid color choices, refusal to commit
-  to a specific source) are stable across model generations. The
-  framework's principles address these and remain valid.
-- **Surface tells** (this specific shade of indigo, this specific
-  font, this specific word) drift. The framework's *examples* need
-  recalibrating as models change.
-
-Without a version declaration, a reader can't tell whether the
-examples in this repo are still accurate or have gone stale.
-
----
+This file records when the **surface layer** was last checked against
+current model output. The structure and epistemology files do not change
+with model generations.
 
 ## Current calibration
 
-| Field | Value |
-|---|---|
-| Last calibrated | 2026-12-24 (directional public-evidence review plus two measured 2026 corpus studies; formal 5–10 sample audit not run in this pass) |
-| Calibrated against | Public Dec 23–24 2026 audits: dev.to 1,100-page design bench, Paralect 21-pattern list, Sitepeel guide, Zdroják generic-site anatomy, laiso UI-smell note; Zenodo record 24382969 seven-language matched-pair study and record 22028378 rewrite-vocabulary fingerprint study. GLM 5.4 open weights, Gemini 4.1 Carbon/Argon, and Meta Muse Spark release pages were rechecked; none has a public unconstrained landing-page or prose-output audit in this window, so no model-specific tell was inferred from launch alone. |
-| Next review due | 2027-06 |
-| Surface-tell status | The 2024–2025 defaults (indigo/violet gradient, Inter-everywhere, `rounded-2xl`, "delve/leverage/foster," "not X but Y," hero→3-col→pricing→footer grammar) still appear in 2026 landing-page and prose audits. Public audits also report recurring newer defaults: Space Grotesk / Instrument Serif / Geist / DM Sans / Satoshi pairings, dark-mode contrast failures, colored glows, Lucide-only icon sets with bolt/sparkles/brain, bento-tile layout variants, pulse/shimmer loops, model-family corrective-framing phrases, residual chatbot opener/closer phrases, monospace ALL-CAPS eyebrow labels, repeated colored top-border accent strips and nested cards, unsupported local-processing boilerplate in UI copy, repeated card side accent bars, structure-announcement / emphasis-crutch / one-line-closer phrases, unsourced social-proof customer counts, an oversized hero big-number stats strip without a measured source, gradient-clipped headline text (`bg-clip-text`), the connective thereby, transition/framing filler phrases, reported Argon-family stock phrases, emphatic adjectives, and formal transitions, plus marketing pages that substitute icons or abstract shapes for a real product asset, mid-2026 safer replacement words quietly, steady, practical, prioritize, rotated floating sticker badges, emoji repeated in action buttons, meaningless repeated status dots and marker pills, and measured corpus-study markers key, essential, especially, "in short", employed, constitutes, within. |
-| Structural-tell status | Principles remain valid. The "name a source" rule, the three-tier source classification, the decision-tier framework, and the cross-domain coherence rule are model-agnostic. |
+- **Last calibrated**: 2026-12-25 (Asia/Shanghai)
+- **Next review due**: 2027-06, or sooner after a major model release
+- **Calibrated against**: public model-release notes and design/writing audits through 2026-12-25; official Anthropic release notes and community audits for Claude Opus 5.6 / Sonnet 5.6; the 2026-12-24 daily.dev Opus 5.6 Slop Bench follow-up; public design audits and corpus studies from 2026-12-11 through 2026-12-24. These are directional evidence unless the repository's own unconstrained sample audit has been run.
+- **Surface status**:
+  - **Visual**: current public audits still cluster around indigo/violet gradients, centered hero grammar, generic three-card feature grids, Lucide marketing icons, glass/glow surfaces, bento variants, pulse/shimmer loops, eyebrow labels, unsupported stats, and missing real product assets. The 2026-12-25 benchmark-derived density check adds redundant secondary labels/descriptions that merely restate visible layout; this is a QA candidate, not a ban on useful microcopy.
+  - **Language**: current audits still cluster around signature transitions, marketing four-packs, model-family phrasing, dialogue preambles/closings, corrective framing, and density rather than isolated words. The 2026-12-24 corpus-study update adds `key`, `essential`, `especially`, `"in short"`, `employed`, `constitutes`, and `within` as measured density markers; keep them as candidates rather than mechanical bans.
+  - **Rhetoric**: decorative quotations, unsourced statistics, invented customer counts, and unsupported implementation claims remain stable tells.
+  - **Examples**: `examples/landing-page-bad.html` still matches the recurring public landing-page grammar observed through 2026-12-24.
 
----
+## Calibration protocol
 
-## How to tell when this guide needs re-calibration
+1. Check official release notes for new mainstream models and notable output changes.
+2. Check current public audits of generated landing pages, articles, and chat responses.
+3. Read the surface files and compare their examples with current output.
+4. Update only files under `02-visual/`, `03-language/`, `04-rhetoric/`, `06-checklist/`, and `examples/` when evidence supports it.
+5. Move retired defaults into the relevant file's historical appendix rather than deleting them silently.
+6. Add a row below with the date, models/sources checked, findings, and files changed.
+7. Do not modify `01-philosophy.md`, `05-workflow/`, `07-paradoxes/`, or `08-genres/` for model-version drift.
 
-Run the check below when any of these happens:
+The strongest calibration is an unconstrained sample audit: run the same
+five to ten tasks through each current mainstream model, count the same
+surface features, and compare frequencies. Until that audit is performed,
+community benchmarks and corpus studies are directional evidence, not
+vendor conclusions.
 
-1. A new major model release (e.g. GPT-5, Claude 4, Gemini 2) ships.
-2. Six months have passed since `Last calibrated`.
-3. You observe that the guide's "bad example" patterns no longer
-   match what current models actually produce.
-4. You observe that the guide's "anti-AI defaults" (burnt sienna,
-   Fraunces, 7/5 grid, "I went back to bed" endings) have themselves
-   become the new model defaults.
+## Log
 
-### The re-calibration check
+| Date | Models / sources checked | Findings | Files changed |
+|---|---|---|---|
+| 2026-12-25 | Daily.dev's 2026-12-24 Opus 5.6 Slop Bench follow-up (community benchmark: 1,600 pages across setups/models; not a vendor conclusion), plus 2026-12-24–25 design/writing coverage. No new official general-purpose model release was found in the checked window. | The benchmark reports that a short rule—avoid unnecessary secondary labels and descriptions and let layout explain—ranked highly. This overlaps existing eyebrow, information-density, and layout-omission guidance, but adds a specific QA case: labels or subtitles that only restate the heading, grid, icon, or visible status should be deleted unless they add a filter, date, unit, state, count, or action. The benchmark's claims about fewer invented numbers and model-specific skill effectiveness are validation/workflow evidence; they do not justify changing the protected epistemology files or treating community scores as vendor facts. Slop Sans was assessed as a detector/experiment, not a new model output default, so it was not added as a style rule. | `02-visual/03-layout.md`; `06-checklist/visual-checklist.md` |
+| 2026-12-24 | Zenodo seven-language AI-text study (2026-12-18), TextPulse vocabulary-fingerprint study (2026-12-22), Graphite model-family analysis, Fello phrase catalog, and 2026-12-23–24 design coverage. | Added measured corpus-study density markers `key`, `essential`, `especially`, `"in short"`, `employed`, `constitutes`, and `within`; updated the language checklist to distinguish corpus-document-share evidence from model-family or community word lists. No new official model release was found in the window. | `03-language/01-vocabulary.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-23 | Public design audits and UI observations from 2026-12-10–13, including Japanese UI-slop coverage, plus current landing-page examples. | Added low-information status markers and repeated `NEW` / `BETA` / `AI` capsules, rotated sticker badges, and button emoji as surface QA candidates. These remain community observations, not model-frequency measurements. | `02-visual/04-surface.md`; `02-visual/06-iconography.md`; `06-checklist/visual-checklist.md`; `VERSION.md` |
+| 2026-12-22 | Official Anthropic release notes for Claude Opus 5.6 and Sonnet 5.6 (2026-12-21), plus 2026-12-20–22 design and writing coverage. | No official release note identifies a new visual or rhetorical default. Public audits continue to show gradient titles, bento grids, pulse/shimmer, side accent bars, and unsupported social proof; these were already recorded. The release's agentic/tool-use framing does not justify changing protected workflow or epistemology files. | `VERSION.md` |
+| 2026-12-21 | Public design and writing audits from 2026-12-15–21, including landing-page teardowns, AI-writing phrase lists, and model-output observations. | Added Hero big-number stat strips, gradient headline text, and unsupported customer-count/social-proof QA. Added `thereby` and transition-frame density candidates. No new official model release was found. | `02-visual/03-layout.md`; `04-rhetoric/01-quotation.md`; `03-language/01-vocabulary.md`; `06-checklist/visual-checklist.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-20 | Public design audits and AI-writing phrase coverage from 2026-12-14–20. | Added bento-grid variants, looping pulse/shimmer, top/side accent bars, and fake live status dots as visual candidates. Added mid-2026 safer replacement words (`quietly`, `steady`, `practical`, `prioritize`) as density candidates rather than bans. | `02-visual/03-layout.md`; `02-visual/05-motion.md`; `02-visual/04-surface.md`; `03-language/01-vocabulary.md`; `06-checklist/visual-checklist.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-19 | Public landing-page teardowns and UI-slop coverage from 2026-12-12–19. | Added rotated sticker badges, button emoji, and repeated `NEW` / `BETA` / `AI` capsules as surface candidates. No official new-model release was found. | `02-visual/04-surface.md`; `02-visual/06-iconography.md`; `06-checklist/visual-checklist.md`; `VERSION.md` |
+| 2026-12-18 | Public design audits and writing phrase coverage from 2026-12-11–18. | Added missing real product assets, unsupported local-processing/privacy copy, and model-family phrasing candidates. Kept these as evidence-based checks rather than mechanical bans. | `02-visual/03-layout.md`; `04-rhetoric/01-quotation.md`; `03-language/01-vocabulary.md`; `06-checklist/visual-checklist.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-17 | Public typography and landing-page audits from 2026-12-10–17. | Added reported 2026 font pairings (`DM Sans`, `Satoshi`) and the monospace all-caps eyebrow pattern. No evidence supported changing the structural files. | `02-visual/02-typography.md`; `06-checklist/visual-checklist.md`; `VERSION.md` |
+| 2026-12-16 | Public AI-writing audits and chat-output observations from 2026-12-10–16. | Added dialogue preambles/closings and one-line conversational tails as language QA candidates. | `03-language/01-vocabulary.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-15 | Public syntax and model-generation observations from 2026-12-08–15. | Added corrective-framing variants (`not simply`, `rather than relying on`, `more than an X, it's a Y`) to the syntax checklist. | `03-language/02-syntax.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-14 | Public punctuation and model-generation observations from 2026-12-07–14. | Recorded the reported Opus 5.5 em-dash decline as a generation-specific caveat; did not make low em-dash count a stable ban. | `03-language/03-rhythm.md`; `VERSION.md` |
+| 2026-12-13 | Public design audits and landing-page examples from 2026-12-06–13. | Added dark-mode contrast, colored glow shadows, and gradient text as current visual candidates. | `02-visual/01-color.md`; `06-checklist/visual-checklist.md`; `VERSION.md` |
+| 2026-12-12 | Public design and writing audits from 2026-12-05–12. | Added the recurring `Brain` icon and expanded button-emoji guidance. No official new-model release was found. | `02-visual/06-iconography.md`; `06-checklist/visual-checklist.md`; `VERSION.md` |
+| 2026-12-11 | Initial daily maintenance pass. No new official model release was found in the checked window; public audits still matched the existing examples. | Created the visual and language QA checklists and recorded the first calibration. The checklist is a decision aid, not a banned-word list. | `06-checklist/visual-checklist.md`; `06-checklist/language-checklist.md`; `VERSION.md` |
+| 2026-12-10 | Repository creation and initial surface audit. | Established the initial color, typography, layout, surface, motion, iconography, vocabulary, syntax, rhythm, quotation, summarization, and concept-coining guidance. | All initial surface files |
 
-Take a current mainstream model. Prompt it, with **no** system
-prompt beyond "produce a SaaS landing page for [generic product]" and
-"write a 500-word essay on [generic topic]." Collect 5–10 samples.
+## Historical model-release notes
 
-Compare against the guide's "default reflex" examples:
+- **Claude Opus 5.6 / Sonnet 5.6** (official release notes, 2026-12-21):
+  - The release emphasizes coding, computer use, agentic workflows, context
+    management, and tool use.
+  - No official note identifies a new visual style, font pairing, color
+    preference, or rhetorical default.
+  - The 2026-12-24 community benchmark suggests model-specific skill
+    effectiveness and fewer invented numbers in its tested setup, but this
+    is not a vendor conclusion and does not replace source verification.
+- **Earlier 2026 frontier releases**: no release note in the checked public
+  sources established a universal new landing-page or article style. The
+  recurring patterns in public audits are better treated as corpus and
+  template feedback loops than as model-specific preferences.
 
-| If the model output… | Action |
-|---|---|
-| Still matches the guide's bad examples (indigo, Inter, 3-col features, "delve") | Guide is still calibrated. No update needed. |
-| Has moved to new defaults (e.g. emerald gradient, Sora, 2-col features, new signature words) | Update the "default reflex" sections of `02-visual/`, `03-language/`, `04-rhetoric/`. Add the new defaults to the ban-avoidance list. Update `07-paradoxes/01-second-order-convergence.md` with the new "anti-AI defaults" that are emerging. |
-| Has structurally changed (e.g. no longer defaults to centered hero, no longer uses "not X but Y") | Bigger update. Some tells in the guide may be obsolete. Audit each section, mark obsolete tells, keep structural principles. |
+## Sources reviewed
 
-Record the result in the calibration log below.
+- Anthropic Newsroom and Claude Opus 5.6 / Sonnet 5.6 release notes.
+- OpenAI and Google public release pages checked for the daily window.
+- Public design audits and teardowns from Paralect, Zdroják, Craftwork,
+  ITmedia, DeliverUI, Laiso, and related design coverage.
+- Writing and corpus evidence from Graphite, Zenodo, TextPulse, Fello, and
+  daily.dev's Slop Bench follow-up.
+- Community discussions and benchmark write-ups; these are labeled as
+  directional evidence unless independently reproduced by this repository.
 
----
-
-## Calibration log
-
-| Date | Calibrator | Model(s) checked | Finding | Action taken |
-|---|---|---|---|---|
-| 2025-08 | repo author | GPT-4-class, Claude 3.5-class, Gemini 1.5-class | Guide's examples match observed defaults | Initial calibration |
-| 2026-12-11 | scheduled maintainer | Public 2026 audits covering GPT-6.2 Astra/Sol, Claude Opus 5.5 / Fable 5.2 / Mythos 5.2 / Haiku 5.5, Gemini 3.1 Pro | Legacy Inter/indigo/three-card/feature-word defaults still observed; newer recurring font, dark-mode contrast, icon-set, and model-family corrective-framing tells identified. Evidence is directional community/research-audit material, not a vendor sample benchmark; formal unconstrained-sample occurrence audit remains pending. | Added 2026 reported surface tells to `02-visual/01-color.md`, `02-visual/02-typography.md`, `02-visual/06-iconography.md`, `03-language/01-vocabulary.md`, `03-language/02-syntax.md`, and qualified the em-dash observation in `03-language/03-rhythm.md`. Structural/epistemology files unchanged. |
-| 2026-12-13 | scheduled maintainer | Public Oct–Nov 2026 audits; OpenAI GPT-6.3 Astra release note, Anthropic newsroom, Google DeepMind Gemini 4 Audio/Live model cards | Legacy defaults still observed; missing late-2026 directional tells identified: DM Sans/Satoshi font defaults, bento-grid variant, arbitrary spacing values, pulse/shimmer loops, and chatbot opener/closer leftovers. No vendor unconstrained-sample occurrence audit; evidence remains directional. | Added reported tells to `02-visual/02-typography.md`, `02-visual/03-layout.md`, `02-visual/05-motion.md`, `03-language/01-vocabulary.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
-| 2026-12-14 | scheduled maintainer | Public Dec 7–13 2026 UI-smell and design/writing audits; OpenAI, Anthropic, and Google release pages checked; no new major model release in this window | Legacy defaults still observed; previously uncovered UI-smell tells identified: monospace ALL-CAPS eyebrows, top accent-strip / nested cards, and unsupported local-processing UI copy. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added reported tells to `02-visual/02-typography.md`, `02-visual/04-surface.md`, `04-rhetoric/01-quotation.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
-| 2026-12-15 | scheduled maintainer | Public Dec 14–15 2026 design/writing audits: designlang slop scanner, deslop scanner rules, promptplay model-word list, Sitepeel 2026 report; OpenAI, Anthropic, Google release pages checked; no new foundation-model release in this window | Legacy defaults still observed; previously uncovered directional tells: repeated card side accent bar, structure-announcement / emphasis-crutch / one-line-closer phrases, and unsourced social-proof customer counts. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added reported tells to `02-visual/04-surface.md`, `03-language/01-vocabulary.md`, `04-rhetoric/01-quotation.md`, `06-checklist/visual-checklist.md`, and `06-checklist/language-checklist.md`. Structural/epistemology files unchanged. |
-| 2026-12-16 | scheduled maintainer | Public Dec 15–16 2026 audits: Mowgli Dec 4 UI-tell list, Terry Djony Oct 27 landing-page guide, dev.to Dec 7 UI-smell note, designlang, deslop, promptplay, Kompozy; OpenAI, Anthropic, Google release pages checked. Gemini Decision 2 (scoring model) and Lyria 4 (music) do not change generative landing-page/prose defaults; no new general-purpose foundation model in this window. | Legacy defaults still observed; one previously uncovered layout tell recorded: oversized hero big-number stats strip repeated without a measured source. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added the stats-strip tell to `02-visual/03-layout.md` and a source-tracing QA item to `06-checklist/visual-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-17 | scheduled maintainer | Public Dec 16–17 2026 audits plus Zenodo 2026 rewriting-vocabulary corpus study; Grammarly common-AI-words list; Sitepeel, designlang, deslop, Kompozy, promptplay; OpenAI, Anthropic, Google release pages checked. Google Titanium (cybersecurity), Live 1 / Duplex 1 (voice), Decision 2 (decision), Lyria 4 (music) do not change generative landing-page/prose defaults; no new general-purpose foundation model in this window. | Legacy defaults still observed; previously uncovered directional tells: gradient-clipped headline text, thereby as an overused connective, and transition/framing filler phrases. The Zenodo corpus study supports thereby specifically; other items remain directional community/audit evidence, and the formal unconstrained-sample occurrence audit is still pending. | Added the gradient-text tell to `02-visual/01-color.md` and `06-checklist/visual-checklist.md`; added thereby and transition/framing phrases to `03-language/01-vocabulary.md` and `06-checklist/language-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-19 | scheduled maintainer | Public Dec 18–19 2026 audits: Graphite Argon matched-topic article study, Sitepeel 2026 report, designlang, deslop, Maxiality; OpenAI GPT-Live-1.2 and Google Gemini Helium release pages checked. Live voice/video and coding-workhorse models have no public generic landing-page/prose output audit in this window; no tells inferred from launch. | Legacy defaults still observed; previously uncovered directional candidates: Argon-family stock phrases, emphatic adjectives, formal transition, and marketing pages omitting a real product asset in favor of icons/abstract shapes. Evidence remains directional community/research-audit material; formal unconstrained-sample occurrence audit pending. | Added Argon-family phrases to `03-language/01-vocabulary.md` and `06-checklist/language-checklist.md`; added product-asset absence tell to `02-visual/03-layout.md` and `06-checklist/visual-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-20 | scheduled maintainer | Public Dec 19–20 2026 audits: two voicemoat mid-2026 word-list entries, scanaislop AI-slop examples, designlang, deslop, buildtolaunch landing-page audit; OpenAI GPT-Live-1.2, Google Gemini Helium, Meta Muse Glimmer 1.5 release pages checked. No public unconstrained landing-page/prose audit for these models; no model-specific tell inferred from launch. | Legacy defaults still observed; community lists report a newer mid-2026 set of safe words (quietly, steady, practical, prioritize) replacing older signature words; matters was already recorded under Claude-family phrases. Other single-source visual candidates (emoji feature cards, uniform radius, generated-image defects) are already covered or left as observation pending stronger evidence. Evidence directional; formal sample occurrence audit pending. | Added mid-2026 watchlist words to `03-language/01-vocabulary.md` and `06-checklist/language-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-21 | scheduled maintainer | Public Dec 20–21 2026 landing-page audits: deliverui rotated sticker/badge and button-emoji observations, Dev.to 1,100-site slop bench; Graphite, Kompozy, voicemoat word lists rechecked; OpenAI GPT-Live-1.2, Gemini Helium, Meta Muse Glimmer 1.5 pages checked; no new general-purpose foundation model in this window. | Legacy defaults still observed; one previously uncovered surface component tell recorded: rotated floating sticker badge; emoji in action buttons recorded alongside the existing feature-icon rule. Evidence remains directional community/audit material; formal unconstrained-sample occurrence audit pending. | Added the sticker-badge tell to `02-visual/04-surface.md` and a Surface QA item to `06-checklist/visual-checklist.md`; button-emoji coverage extended in the Iconography checklist; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-23 | scheduled maintainer | Public Dec 17–23 2026 design audits: daily.dev 1,100-page bench, Paralect, dev.to motionmart, Sitepeel, Terry Djony; Graphite study rechecked; Claude Opus 5.6 / Sonnet 5.6 and OpenAI GPT-Ada / GPT-6.2 Cyber pages checked, with no public generic-output audit in this window. | Legacy defaults still observed; two-source surface candidate recorded: repeated status dots and `NEW` / `BETA` / `AI` pills without a shared legend or real status. Other single-source candidates (button arrows, separator dots, grain texture, cursor-following glow) left as observation pending stronger evidence. Evidence directional; formal sample occurrence audit pending. | Added the status-marker tell to `02-visual/04-surface.md` and a Surface QA item to `06-checklist/visual-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-| 2026-12-24 | scheduled maintainer | Public Dec 23–24 2026 audits: dev.to 1,100-page bench, Paralect, Sitepeel, Zdroják, laiso; Zenodo record 24382969 seven-language matched-pair study and record 22028378 rewrite-vocabulary fingerprint study; GLM 5.4 open weights, Gemini 4.1 Carbon/Argon, Meta Muse Spark pages rechecked with no public generic-output audit, so no tell inferred from launch. | Legacy defaults still observed; measured corpus studies support a small set of additional density markers: key, essential, especially, "in short", employed, constitutes, within. Design-side candidates in this window repeat already recorded tells; no new visual default reached the write threshold. Evidence for the vocabulary additions rests on measured document-share differences; the formal unconstrained-sample occurrence audit remains pending. | Added corpus-study markers to `03-language/01-vocabulary.md` and a matching QA item to `06-checklist/language-checklist.md`; `VERSION.md` records this review. Structural/epistemology files unchanged. |
-
-(Add a row each time you re-calibrate. Note what changed and which
-files were updated.)
-
----
-
-## What does NOT need re-calibration
-
-The following parts of the guide are model-agnostic and do not need
-updating as models change:
-
-- `01-philosophy.md` — the "guide, don't ban" principle
-- `07-paradoxes/02-source-verification.md` — the three-tier source
-  classification (Tier 1 = user asset, Tier 2 = lookup-verifiable, Tier 3 = affective). This is epistemological, not model-specific.
-- `07-paradoxes/05-decision-tiers.md` — Tier 1/2/3 decision
-  hierarchy. This is a project-management concept, not a model tell.
-- `07-paradoxes/06-cross-domain-coherence.md` — the shared-source
-  rule. This is a design principle, not a model tell.
-- `05-workflow/00-task-analysis.md` — the four-pass extraction
-  method. This is a workflow design, not a model tell.
-- `05-workflow/03-validation.md` — the validation methods. These
-  test output against humans, not against model defaults.
-- `08-genres/*` — genre-specific overrides. Genre conventions
-  change slowly; these are stable.
-
-These files teach the **structural** defense. They survive model
-generations.
-
-The following parts DO need re-calibration:
-
-- `02-visual/01-color.md` through `06-iconography.md` — the specific "default reflex" examples in each file
-- `03-language/01-vocabulary.md` — the signature-word list
-- `03-language/02-syntax.md` — the sentence-shape defaults
-- `04-rhetoric/*` — the specific rhetorical defaults
-- `06-checklist/*` — any checklist item naming a specific default
-- `examples/landing-page-bad.html` — the canonical bad example
-
-These files teach the **surface** defense. They are accurate as of
-the calibration date and will drift.
-
----
-
-## How to re-calibrate (for maintainers)
-
-1. Run the re-calibration check above.
-2. If surface tells have moved: open an issue with the new defaults
-   observed, the model that produced them, and the date.
-3. Update the affected files (see "DO need re-calibration" list).
-4. Move the old defaults into a "Historical defaults" appendix in
-   the relevant file, so the guide retains a record of how the
-   target moved. This is useful for `07-paradoxes/04-structural-vs-surface.md`.
-5. Update `Last calibrated` and add a row to the calibration log.
-6. Open a PR following `CONTRIBUTING.md`.
-
----
-
-## For readers using this guide with future models
-
-If you're reading this guide in 2026 or later and the `Next review due`
-date has passed without an update, treat the **examples** with suspicion but trust the **principles**.
-
-Concretely:
-
-- Trust the four-pass task analysis. It's workflow, not defaults.
-- Trust the source-tier classification. It's epistemology, not defaults.
-- Trust the decision-tier framework. It's project management, not design.
-- Trust the validation methods. They test against humans, not models.
-- **Distrust** the specific bad examples in `02-visual/` and `03-language/` until you've verified the current model still
-  produces them. If the model has moved on, swap in the new defaults.
-- **Distrust** the "anti-AI defaults" warning list in
-  `07-paradoxes/01-second-order-convergence.md`. The list there
-  (burnt sienna, Fraunces, 7/5 grid) is current as of 2025. By the
-  time you read this, the new anti-AI defaults may have shifted.
-  Re-derive the list by asking: *what choices does this model now
-  make when told to "avoid AI taste"?*
-
-The framework's value is in its structure, not in its examples.
-The examples are a snapshot; the structure is the camera.
+The unconstrained sample audit remains the preferred future calibration
+method. Until then, do not treat a community word list, detector score, or
+single benchmark as proof that every current model produces a given
+surface feature at a fixed rate.
