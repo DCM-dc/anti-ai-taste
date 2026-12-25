@@ -168,6 +168,13 @@ page, maybe yes to all. For a field-tool dashboard, no to all. For a
 personal portfolio, almost no to all. **The decision to omit is louder
 than any decision to include.**
 
+Redundant explanatory copy is the copy-level version of the same reflex:
+a small label or subtitle can restate what the heading, grid, icon, or
+visible status already shows. A useful label adds a filter, date, unit,
+state, count, or action; if it only names the section type or describes
+the layout itself, delete it and let the interface explain. This is a
+density check, not a ban on necessary microcopy.
+
 ## Heuristic questions
 
 Before producing the layout, answer:
