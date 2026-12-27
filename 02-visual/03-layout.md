@@ -22,6 +22,8 @@ The hero stats strip is the same reflex as the social-proof logo row: three or f
 
 The missing-product-asset reflex: cards lean on icons, blurred blobs, or abstract illustrations instead of a screenshot, interface, or physical product photo when the product itself is what the page should demonstrate. An icon summarizes a feature; it does not show the product.
 
+**2026 community frequency snapshot.** In daily.dev's December 2026 benchmark of 1,100 generated pages, big stat rows appeared on 29%, pill badges above headlines on 23%, always-on dark mode with gray text on 22%, two fonts mixed in headlines on 20%, and gradients/glows on 19%; purple appeared on 3%. These are observed page patterns across generated outputs and setups, not universal model probabilities. The useful warning is stacking three or more template markers on one page, not treating any single stat row, pill, gradient, or font pair as automatically wrong.
+
 Every section is full-width, vertically stacked, content centered. Spacing
 often falls back to one-off arbitrary values such as `mt-[13px]` instead of
 a shared spacing scale.
@@ -121,7 +123,7 @@ The grammar is internally consistent and not always wrong — but it's
     Asymmetric: live readout takes 7/12 width (most important),
     install list takes 5/12 (secondary), alerts below as full-width
     chronological log.
--->
+--> 
 
 <body>
   <nav>

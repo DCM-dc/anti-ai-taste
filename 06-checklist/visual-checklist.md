@@ -25,6 +25,7 @@ user, and content in mind.
 - [ ] The layout reflects content weight rather than a universal centered hero + three-card grid.
 - [ ] At least one standard section deliberately omitted (hero / social proof / 3-col features / pricing / FAQ / CTA banner / 4-col footer).
 - [ ] No secondary label or description merely restates the heading, grid, icon, or visible status; if the layout already explains it, delete the extra copy.
+- [ ] If several benchmarked markers—stat row, headline pill, gray-on-dark mode, mixed headline fonts, gradients/glow—are stacked, each has a source or is removed; one marker alone is not a failure.
 - [ ] Grids are asymmetric when content weights are unequal.
 - [ ] Real screenshots, interface states, or product images replace decorative icons/blobs when the product itself must be demonstrated.
 - [ ] Spacing uses a shared scale rather than arbitrary one-off values.

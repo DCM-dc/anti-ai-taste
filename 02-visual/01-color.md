@@ -11,17 +11,15 @@
 - Large colored glows and colored box-shadows as the dark-mode substitute for the old light gradient
 - Gradient text: a headline word or phrase filled with an indigo/violet gradient via `bg-clip-text` (transparent text over the gradient), the typographic cousin of the background gradient
 
+**2026 community frequency snapshot.** Daily.dev's December 2026 benchmark of 1,100 generated pages reported purple on 3% and gradients/glows on 19%. This is a community benchmark of generated pages and setups, not a vendor frequency count or an unconstrained model audit. It does not mean indigo/purple is impossible, but the old claim that purple is still the dominant current default is stale as a frequency claim. Keep the source-driven rule: a hue is defensible only from brand, domain, locale, or user context, not from avoiding one banned color.
+
 ## Why the reflex exists
 
 Tailwind CSS is the dominant styling framework in the model's training corpus.
-Tailwind's documentation, examples, and component libraries defaulted to
-`bg-indigo-500` for years (Tailwind's author has publicly apologized for this).
-The model learned "modern web = indigo/purple" as a correlation, and reproduces
-the correlation as if it were a preference.
+Tailwind's documentation, examples, and component libraries defaulted to `bg-indigo-500` for years (Tailwind's author has publicly apologized for this).
+The model learned "modern web = indigo/purple" as a correlation, and reproduces the correlation as if it were a preference.
 
-The feedback loop is self-reinforcing: developers use Tailwind → Tailwind
-defaults enter training data → AI generates Tailwind defaults → developers
-ship → re-enters training data.
+The feedback loop is self-reinforcing: developers use Tailwind → Tailwind defaults enter training data → AI generates Tailwind defaults → developers ship → re-enters training data.
 
 ## Bad example (the default, annotated)
 
@@ -41,9 +39,7 @@ ship → re-enters training data.
 ```
 
 **Why this smells:**
-Every value here is the modal value in the training distribution. There is
-no source. If asked "why indigo?", the only honest answer is "because that's
-what most tutorials use." That is the definition of a default.
+Every value here is the modal value in the training distribution. There is no source. If asked "why indigo?", the only honest answer is "because that's what most tutorials use." That is the definition of a default.
 
 ## Good example (source-driven, annotated)
 
@@ -81,8 +77,7 @@ what most tutorials use." That is the definition of a default.
 - The lightness comes from the user context (a real constraint).
 - The accent comes from hardware semantics (a real convention).
 - The warmth comes from the locale (sun-readable surfaces skew warm).
-- The decision to use **no gradient** comes from the product type (field tools
-  are not marketing surfaces).
+- The decision to use **no gradient** comes from the product type (field tools are not marketing surfaces).
 
 Nothing here is the centroid. Every value is conditional.
 
@@ -144,5 +139,5 @@ Choose a color palette. Before producing, answer in plain text:
 4. Gradient: yes / no. If yes, what does it communicate?
    If you can't answer in one sentence, the answer is no.
 
-Then produce the palette. Annotate each value with its source in a comment.
+Then produce the palette. Annotate each choice with its source in a comment.
 ```
